@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doğa Yaşam Parkı & Hayvanat Bahçesi</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigasyon -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">🦁 Doğa<span>Yaşam</span></a>
+            <nav class="nav-links" id="navLinks">
+                <a href="#hayvanlar">Hayvanlarımız</a>
+                <a href="#etkinlikler">Besleme & Etkinlikler</a>
+                <a href="#biletler">Bilet & Ziyaret</a>
+                <a href="#iletisim">İletişim</a>
+            </nav>
+            <button class="menu-toggle" id="menuToggle" aria-label="Menüyü Aç">☰</button>
+        </div>
+    </header>
+
+    <!-- Hero Bölümü -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <span class="badge">Doğayı Keşfet, Yaşamı Koru</span>
+            <h1>Vahşi Doğanın Büyülü Dünyasına Hoş Geldiniz</h1>
+            <p>Nesli tükenmekte olan türleri yakından tanıyın, doğal yaşam alanlarını keşfedin ve ailenizle unutulmaz bir gün geçirin.</p>
+            <div class="hero-buttons">
+                <a href="#biletler" class="btn btn-primary">Online Bilet Al</a>
+                <a href="#hayvanlar" class="btn btn-secondary">Hayvanları İncele</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- İstatistikler -->
+    <section class="stats-bar">
+        <div class="container stats-grid">
+            <div class="stat-item">
+                <h3>120+</h3>
+                <p>Farklı Hayvan Türü</p>
+            </div>
+            <div class="stat-item">
+                <h3>45 Hektar</h3>
+                <p>Doğal Yaşam Alanı</p>
+            </div>
+            <div class="stat-item">
+                <h3>35+</h3>
+                <p>Koruma Altındaki Tür</p>
+            </div>
+            <div class="stat-item">
+                <h3>09:00 - 18:00</h3>
+                <p>Her Gün Açık</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hayvanlarımız -->
+    <section id="hayvanlar" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Sakinlerimizle Tanışın</h2>
+                <p>Kategorilere göre filtreleyerek parkımızdaki dostlarımızı yakından tanıyın.</p>
+            </div>
+
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Tümü</button>
+                <button class="filter-btn" data-filter="memeliler">Memeliler</button>
+                <button class="filter-btn" data-filter="kuslar">Kuşlar</button>
+                <button class="filter-btn" data-filter="surungenler">Sürüngenler</button>
+            </div>
+
+            <div class="animals-grid" id="animalsGrid">
+                <!-- Kartlar JS ile dinamik olarak doldurulacak -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Besleme ve Etkinlik Takvimi -->
+    <section id="etkinlikler" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Günlük Besleme & Etkinlik Saatleri</h2>
+                <p>Bakıcılarımızın sunumları eşliğinde hayvanların beslenme rutinlerini izleyin.</p>
+            </div>
+            <div class="schedule-list">
+                <div class="schedule-card">
+                    <div class="time-badge">10:30</div>
+                    <div class="schedule-info">
+                        <h4>Penguenlerin Sabah Kahvaltısı</h4>
+                        <p>Kutup Bölgesi • Bakıcı Söyleşisi Dahil</p>
+                    </div>
+                </div>
+                <div class="schedule-card">
+                    <div class="time-badge">13:00</div>
+                    <div class="schedule-info">
+                        <h4>Zürafalarla Yakın Temas & Besleme</h4>
+                        <p>Afrika Savanası • Ziyaretçi Katılımlı</p>
+                    </div>
+                </div>
+                <div class="schedule-card">
+                    <div class="time-badge">15:00</div>
+                    <div class="schedule-info">
+                        <h4>Aslan Ailesi Öğle Yemeği</h4>
+                        <p>Büyük Kediler Vadisi • Gözlem Terası</p>
+                    </div>
+                </div>
+                <div class="schedule-card">
+                    <div class="time-badge">16:30</div>
+                    <div class="schedule-info">
+                        <h4>Tropik Kuşlar Uçuş Gösterisi</h4>
+                        <p>Açık Hava Amfi • Eğitici Sunum</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bilet Hesaplayıcı ve Ziyaret Bilgileri -->
+    <section id="biletler" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Ziyaretinizi Planlayın & Bilet Hesaplayın</h2>
+                <p>Grup ve aile indirimleriyle bilet tutarınızı hemen hesaplayın.</p>
+            </div>
+            <div class="ticket-wrapper">
+                <div class="ticket-calculator">
+                    <h3>Hızlı Bilet Hesaplayıcı</h3>
+                    <div class="ticket-row">
+                        <div>
+                            <strong>Yetişkin (18+ Yaş)</strong>
+                            <span>250 ₺ / Kişi</span>
+                        </div>
+                        <div class="counter">
+                            <button type="button" onclick="updateTicket('adult', -1)">-</button>
+                            <span id="adultCount">1</span>
+                            <button type="button" onclick="updateTicket('adult', 1)">+</button>
+                        </div>
+                    </div>
+                    <div class="ticket-row">
+                        <div>
+                            <strong>Çocuk / Öğrenci (4-17 Yaş)</strong>
+                            <span>150 ₺ / Kişi</span>
+                        </div>
+                        <div class="counter">
+                            <button type="button" onclick="updateTicket('child', -1)">-</button>
+                            <span id="childCount">0</span>
+                            <button type="button" onclick="updateTicket('child', 1)">+</button>
+                        </div>
+                    </div>
+                    <div class="ticket-row">
+                        <div>
+                            <strong>0-3 Yaş Bebek</strong>
+                            <span>Ücretsiz</span>
+                        </div>
+                        <div class="counter">
+                            <button type="button" onclick="updateTicket('infant', -1)">-</button>
+                            <span id="infantCount">0</span>
+                            <button type="button" onclick="updateTicket('infant', 1)">+</button>
+                        </div>
+                    </div>
+                    <div class="ticket-total">
+                        <span>Toplam Tutar:</span>
+                        <strong id="totalPrice">250 ₺</strong>
+                    </div>
+                    <button type="button" class="btn btn-primary w-100" id="reserveBtn">Rezervasyon Oluştur</button>
+                    <p id="reservationMsg" class="reservation-msg"></p>
+                </div>
+
+                <div class="visit-rules">
+                    <h3>Ziyaretçi Kuralları</h3>
+                    <ul>
+                        <li>🚫 Hayvanlara dışarıdan yiyecek vermek kesinlikle yasaktır.</li>
+                        <li>📸 Flaşlı fotoğraf çekimi hayvanları ürkütebileceği için kapalı tutulmalıdır.</li>
+                        <li>🚶‍♂️ Belirlenen yürüyüş parkurlarının dışına çıkılmamalıdır.</li>
+                        <li>♻️ Doğayı korumak için çöplerinizi geri dönüşüm kutularına atınız.</li>
+                        <li>♿ Parkımızın tamamı bebek arabası ve tekerlekli sandalye erişimine uygundur.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Alt Bilgi (Footer) -->
+    <footer id="iletisim" class="footer">
+        <div class="container footer-grid">
+            <div>
+                <a href="#" class="logo footer-logo">🦁 Doğa<span>Yaşam</span></a>
+                <p>Doğal yaşamı koruma, eğitim ve araştırma merkezi.</p>
+            </div>
+            <div>
+                <h4>Ziyaret Saatleri</h4>
+                <p>Hafta İçi: 09:00 - 18:00</p>
+                <p>Hafta Sonu: 09:00 - 19:30</p>
+            </div>
+            <div>
+                <h4>İletişim</h4>
+                <p>📍 Orman Yolu Cad. No:42, Yeşilvadi</p>
+                <p>📞 +90 (212) 555 01 99</p>
+                <p>✉️ bilgi@dogayasamparki.example.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Doğa Yaşam Parkı & Hayvanat Bahçesi. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <!-- Hayvan Detay Modalı -->
+    <div class="modal" id="animalModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
